@@ -2,6 +2,6 @@ here  my notes about html course
 resources :
 w3school
 web school
-route 
+
 stack over flow
 elzero school
